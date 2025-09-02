@@ -1,0 +1,172 @@
+$color-primary: #5b3000;
+$color-secondary: #66462c;
+$color-pale: #726953;
+$color-mid: #76877d;
+$color-dark: #82a6b1;
+$color-black-transparent: rgba(0, 0, 0, 0.5);
+$color-teal: #515a47;
+
+$body-font: "Open Sans", sans-serif;
+$header-font: "Lobster", cursive;
+
+body {
+    font-family: $body-font;
+}
+h1, h2, h3 {
+    font-family: $header-font;
+}
+h2 {
+    color: $color-primary;
+}
+header {
+    padding: 30px;
+    background-image: linear-gradient(to right, $color-secondary, $color-primary, $color-dark);
+    color: white;
+}
+header {
+    h2 {
+        color: $color-pale;
+    }
+}
+footer {
+    background-image: linear-gradient($color-pale, white);
+    padding: 20px 0;
+}
+.row-content{
+    padding: 50px;
+    border-bottom: 1px ridge;
+    min-height: 100px;
+}
+.navbar {
+    background-color: $color-mid;
+}
+
+.accordion-button{
+    background-color: #d3d3d3;
+}
+.carousel-caption {
+    background-color: $color-black-transparent;
+}
+.carousel {
+    border: solid $color-secondary;
+}
+.home-container{
+    background: $color-teal;
+    height: 100vh
+}
+nav h1{
+    padding-right: 20px;
+}
+ul li a {
+    transition: all .4s ease;
+}
+ul li:hover a{
+    padding: 10px;
+    
+    
+}
+.navbar-text:hover {
+    padding: 10px;
+    background: #ddd;
+    color: #5b3000;
+    border-radius: 10px
+}
+
+
+
+
+*{
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+.sidebar {
+    margin-top: 100vh;
+    position: fixed;
+    left: -250px;
+    width: 250px;
+    height: 100vh;
+    background: $color-primary;
+    transition: all .5s ease;
+}
+.sidebar header{
+    font-size: 22px;
+    color: white;
+    text-align: center;
+    line-height: 70px;
+    background: $color-secondary;
+    -webkit-user-select: none;
+    user-select: none;
+}
+.sidebar ul a {
+    display: block;
+    height: 100%;
+    width: 100%;
+    line-height: 65px;
+    font-size: 20px;
+    color: white;
+    padding-left: 40px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+    border-bottom: 1px solid black;
+    transition: .4s ease;
+}
+ul li:hover a{
+    padding-left: 50px;
+}
+.sidebar ul a i{
+    margin-right: 16px;
+}
+#check{
+    display: none;
+}
+label #btn, label #cancel {
+    position: absolute;
+    cursor: pointer;
+    background: $color-teal;
+    border-radius: 3px;
+}
+label #btn{
+    left: 40px;
+    top: 25px;
+    font-size: 35px;
+    color: white;
+    padding: 6px 12px;
+    transition: all .5s ease;
+}
+label #cancel{
+    z-index: 1111;
+    left: -195px;
+    top: 17px;
+    font-size: 30px;
+    color: $color-pale;
+    padding: 4px 9px;
+    transition: all .5s ease;
+}
+#check:checked ~ .sidebar{
+    left: 0;
+}
+#check:checked ~ label #btn{
+    left: 250px;
+    opacity: 0;
+    pointer-events: none;
+}
+#check:checked ~ label #cancel {
+    left: 195px;
+}
+#check:checked ~ section{
+    margin-left: 250px;
+}
+section{
+    background: url(/img/bk-k3.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-color: $color-teal;
+    transition: all .5s ease;
+}
+.row-content{
+    padding: 50px;
+    border-bottom: 1px ridge;
+    min-height: 150px;
+}
